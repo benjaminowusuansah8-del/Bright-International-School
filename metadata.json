@@ -1,0 +1,6 @@
+{
+  "name": "Bright International School",
+  "description": "Official website for Bright International School in Kwadaso Agric Nzema, Kumasi, Ghana — Nursery through Junior High School (JHS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
